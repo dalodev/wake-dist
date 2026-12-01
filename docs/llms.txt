@@ -25,10 +25,12 @@
 
 ## Use Wake
 
-- [Screens](https://dalodev.github.io/wake-dist/docs/use/screens): Wake's web app screens: Tracking, Roadmap, Team, task detail, Versions and archived projects, updated live while your agents work.
+- [Screens](https://dalodev.github.io/wake-dist/docs/use/screens): Wake's web app screens: Tracking, Roadmap, Team, task detail, Versions, Insights and archived projects, updated live while your agents work.
 - [Versions and tags](https://dalodev.github.io/wake-dist/docs/use/versions): How a git tag releases a version in Wake, which tasks each tag releases, and how versions link to your git host.
+- [Insights](https://dalodev.github.io/wake-dist/docs/use/insights): What Wake's Insights counts for a period: tasks done, time worked, duration, estimates, rework, evidence and code, per day, per agent and per person.
 - [Workspaces and roles](https://dalodev.github.io/wake-dist/docs/use/workspaces): Workspaces hold projects and the people who work on them: switch between them, invite people, what owners, members and viewers can do, and remove a member.
 - [Audit log](https://dalodev.github.io/wake-dist/docs/use/audit-log): Wake's audit log of who changed a workspace's people and tokens: how owners read it, download it as CSV, and what it records.
+- [Installation](https://dalodev.github.io/wake-dist/docs/use/installation): Wake's Installation screen: who administers a server, its accounts, administrators and license key, its id, and the activity of every change.
 - [Tokens](https://dalodev.github.io/wake-dist/docs/use/tokens): Create and revoke personal access tokens that let the wake CLI, a script or a CI pipeline act as you in one workspace.
 - [Your account](https://dalodev.github.io/wake-dist/docs/use/account): Your Wake account: sign in with GitHub, Google, Microsoft or your company's provider, change your password and sign out everywhere.
 
@@ -37,9 +39,11 @@
 - [Install options](https://dalodev.github.io/wake-dist/docs/run/install-options): What Wake's installer needs, its options, how to serve Wake on a domain, what the installer writes, and its hardened services.
 - [Sign-in providers](https://dalodev.github.io/wake-dist/docs/run/sign-in-providers): Turn on sign-in with GitHub, Google, Microsoft or an OpenID Connect provider such as Okta or Keycloak, and how Wake matches accounts.
 - [Sign-up and accounts](https://dalodev.github.io/wake-dist/docs/run/sign-up): Who can create an account on your Wake server, invitation-only sign-up, sign-up limits, and the free plan's accounts with wake-server accounts.
+- [Teams plan](https://dalodev.github.io/wake-dist/docs/run/teams): Wake's Teams plan: what it adds to the free plan, the price per person, how to order and pay, and renewing, adding people, moving and expiry.
+- [License key](https://dalodev.github.io/wake-dist/docs/run/license): Install, replace and remove a Wake installation's Teams license key in the web app or the shell: the installation's id, moving servers, expiry.
 - [Evidence storage](https://dalodev.github.io/wake-dist/docs/run/evidence-storage): Where Wake keeps evidence files such as screenshots and logs: the bundled MinIO, how presigned uploads move files, and using your own storage.
 - [Start and stop](https://dalodev.github.io/wake-dist/docs/run/start-stop): Start and stop Wake with wake-server, bring it back after a reboot when Docker was not running, and remove Wake from a machine.
-- [Status](https://dalodev.github.io/wake-dist/docs/run/status): What wake-server status prints: the version and address, the people the free plan counts, backups, each service's health and the newest release.
+- [Status](https://dalodev.github.io/wake-dist/docs/run/status): What wake-server status prints: the version and address, the people the plan counts, the license, backups, each service's health and the newest release.
 - [Upgrade](https://dalodev.github.io/wake-dist/docs/run/upgrade): Upgrade the Wake server and the wake CLI: which command to run, what upgrades by itself, specific versions, upgrade backups and new-release notices.
 - [Older installations](https://dalodev.github.io/wake-dist/docs/run/older-installations): Steps for Wake installations older than a given release, oldest first; most installations need nothing from this page.
 - [Back up and restore](https://dalodev.github.io/wake-dist/docs/run/backup): Back up a Wake installation with wake-server backup, back up on a schedule, restore a backup and move Wake to another machine.
@@ -51,10 +55,11 @@
 - [wake CLI](https://dalodev.github.io/wake-dist/docs/reference/cli): Every wake CLI command and its options: setup, login, init, sync, watch, connect, doctor, evidence, upgrade and hook, with exit codes and environment.
 - [wake-server](https://dalodev.github.io/wake-dist/docs/reference/wake-server): Every wake-server command that manages a Wake installation, with its exit codes, its environment and the variables the installer reads.
 - [Server environment](https://dalodev.github.io/wake-dist/docs/reference/environment): The Wake server's environment: the settings an installation keeps in .env, and every variable for database, address, sign-in, evidence and logs.
-- [HTTP API](https://dalodev.github.io/wake-dist/docs/reference/api): Wake's HTTP API for your own scripts: endpoints for workspaces, members and invitations, the audit log, tokens and your account.
+- [HTTP API](https://dalodev.github.io/wake-dist/docs/reference/api): Wake's HTTP API for your own scripts: endpoints for workspaces, members and invitations, the audit log, tokens, your account and the installation's accounts.
 - [Troubleshooting](https://dalodev.github.io/wake-dist/docs/reference/troubleshooting): Fix common Wake problems: start with wake doctor, then messages in the repository, on the server and from sign-in providers, and what to do.
 - [Security and privacy](https://dalodev.github.io/wake-dist/docs/reference/security): What leaves your Wake installation, what your agents send to your Wake, and how Wake keeps tokens, passwords, secrets and evidence files.
 - [What the server cleans up](https://dalodev.github.io/wake-dist/docs/reference/cleanup): Which expired records the Wake server deletes by itself every hour, such as sessions, tokens and sign-in requests, and how passes show in the logs.
 - [Verify a download](https://dalodev.github.io/wake-dist/docs/reference/verify-installer): Verify Wake's installer or CLI download before you run it, with the release key, the signed SHA256SUMS file and what the checksums cover.
 - [License](https://dalodev.github.io/wake-dist/docs/reference/license): The licenses that cover Wake's server and web app, the free plan, the CLI and the integrations, the documentation and older releases.
-- [Get help](https://dalodev.github.io/wake-dist/docs/reference/help): Where to ask a question about Wake, what to include when you report a bug, and how to report a vulnerability privately.
+- [Teams license terms](https://dalodev.github.io/wake-dist/docs/reference/teams-license): The Teams license terms: who can buy, what a key allows, payment, refunds, expiry, revocation, liability and your billing details.
+- [Get help](https://dalodev.github.io/wake-dist/docs/reference/help): Where to ask a question about Wake, what to include when you report a bug, how to report a vulnerability privately, and where to buy a Teams license.
