@@ -22,8 +22,9 @@ Read the method from `plan` in `.wake/config.json` (no `plan` means OpenSpec), o
 | Spec Kit (`spec-kit`) | a feature | `specs/<feature>/tasks.md` | `specs/milestones.yaml` | `/speckit.specify`, then `/speckit.plan`, then `/speckit.tasks` |
 | ODD (`odd`) | a feature document | the `## Tasks` section of `odd/tasks/<feature>.md` | `odd/milestones.yaml` | a new `odd/tasks/<feature>.md` with `## Specs`, `## Tasks` and `## Log` |
 
-Wake writes `wake:` ids only into OpenSpec `tasks.md` files; it never writes into Spec Kit
-or ODD files.
+Wake never writes into the plan files. A task without a `<!-- wake:<id> -->` marker gets an id
+derived from its phase and number, so renumbering it or moving it to another phase makes it a
+new task; add a marker by hand to keep its identity.
 
 ## The milestones file
 
