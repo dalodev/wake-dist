@@ -52,7 +52,7 @@
 
 ## Reference
 
-- [wake CLI](https://dalodev.github.io/wake-dist/docs/reference/cli): Every wake CLI command and its options: setup, login, init, sync, watch, connect, doctor, evidence, upgrade and hook, with exit codes and environment.
+- [wake CLI](https://dalodev.github.io/wake-dist/docs/reference/cli): Every wake CLI command and its options: setup, login, init, sync, watch, connect, doctor, evidence, migrate, upgrade and hook, with exit codes and environment.
 - [wake-server](https://dalodev.github.io/wake-dist/docs/reference/wake-server): Every wake-server command that manages a Wake installation, with its exit codes, its environment and the variables the installer reads.
 - [Server environment](https://dalodev.github.io/wake-dist/docs/reference/environment): The Wake server's environment: the settings an installation keeps in .env, and every variable for database, address, sign-in, evidence and logs.
 - [HTTP API](https://dalodev.github.io/wake-dist/docs/reference/api): Wake's HTTP API for your own scripts: endpoints for workspaces, members and invitations, the audit log, tokens, your account and the installation's accounts.
