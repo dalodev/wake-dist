@@ -8,13 +8,22 @@ description: Show the Wake tasks held, free and left in the open milestone
 Show where this repository's Wake work stands. Change nothing:
 do not claim, release or complete any task, and do not report progress.
 
-1. Call `mcp__wake__get_project` with `workspaceId` and `projectId` from `.wake/config.json` for the
+1. Read this installation's plan, Free or Teams, from the session context's `Plan:` line.
+2. Call `mcp__wake__get_project` with `workspaceId` and `projectId` from `.wake/config.json` for the
    milestones, phases and tasks.
-2. Call `mcp__wake__list_available_tasks` for the tasks free now.
-3. Answer in a few lines:
-   - the tasks this session holds, by your session id;
+3. Call `mcp__wake__list_available_tasks` for the tasks free now.
+4. Answer in a few lines:
+   - the plan;
+   - the tasks this session holds, by your session id, each with its open question: one without
+     an answer in the `questions` the session context or your last `mcp__wake__claim_task` or
+     `mcp__wake__heartbeat_task` showed;
    - the tasks other sessions hold;
-   - the open milestone: tasks done out of its total, and the phases left.
+   - the open milestone: tasks done out of its total, and the phases left;
+   - on the Teams plan, the done tasks whose review is `pending` in `mcp__wake__get_project`, and the
+     tasks sent back for rework: those whose `rework` is set in `mcp__wake__list_available_tasks`,
+     with its note.
+
+On the free plan, show no reviews: say that reviews come with the Teams plan.
 
 Suggest `/wake:next` to pick a task, or `/wake:done` when this session holds one that
 is finished.

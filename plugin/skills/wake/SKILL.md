@@ -21,6 +21,15 @@ in, tell the user to run `/mcp` and choose `wake`.
 - If the context says Wake is offline or you are not logged in, tell the user once and work
   normally; do not retry in a loop.
 
+## Plans
+
+- The session context's `Plan:` line names this installation's plan, Free or Teams.
+- On every plan you claim, report, ask with `ask_human` and complete tasks, and people are notified.
+- Reviews, `review_task`, the rework a review asks for, and Slack or Microsoft Teams notifications
+  need the Teams plan.
+- `review_task` answering `plan_required` means this installation is on the free plan, even when
+  the `Plan:` line says Teams: tell the user reviews come with the Teams plan and do not retry.
+
 ## Before working on a task
 
 1. Pick a task from the context or from `list_available_tasks`.
@@ -62,6 +71,24 @@ Before you call `complete_task`, attach proof that the work works and how it loo
   proof is possible (for example a change with nothing to run or show), pass
   `noEvidenceReason` saying why; Wake records it with your verification.
 
+## When you need a decision
+
+- Call `ask_human` instead of guessing when only a person can decide: a product or design
+  choice, a credential, a destructive or irreversible step, requirements that contradict each
+  other. Ask with the task's `taskId` and your `sessionId`; never for what the code, the docs or
+  the user in this session can answer. `ask_human` notifies your user in the browser, by email
+  when the server sends email and, on the Teams plan, in Slack or Microsoft Teams, so do not tell
+  them elsewhere.
+- Write the `question` (up to 2000 characters) with the context a person needs to decide. When
+  you know the options, give them as `choices` (up to 5 distinct ones); omit `choices` for a
+  free answer. A task holds one open question: ask related things in one text, as a second is
+  refused with `question_already_open`.
+- While you wait, keep calling `heartbeat_task` and go on with any work the answer does not
+  change, or call `release_task` and pick another task.
+- Answers arrive in the `questions` of `heartbeat_task` and `claim_task` results, and in the
+  session context when a session starts, each with its `questionId`. An answer shows again in
+  later heartbeats: act on each answer once and do not ask the same question again.
+
 ## Finishing or stopping
 
 - Verify the work first (tests, build, a manual check). Then call `complete_task` with a
@@ -71,3 +98,17 @@ Before you call `complete_task`, attach proof that the work works and how it loo
 - To plan new work, propose phases for your branch with `plan_roadmap`; the planning
   method's files stay the source of truth.
 - To plan a roadmap, its milestones or a new phase, follow the `wake-planning` skill.
+
+## Reviews and rework
+
+- `complete_task` marks the task done at once: go on with your next task, Wake does not wait
+  for a review. On the Teams plan the completion opens a review and its result says
+  `review: "pending"`.
+- A task a reviewer sent back comes first in `list_available_tasks` with a `rework` note: what
+  to redo, who asked and when. `claim_task` returns the same `rework`. Work on that note first,
+  then complete the task again with a verification that answers it.
+- When the user asks you to review a done task, read its work and evidence, then call
+  `review_task` with `approved`, or with `changes_requested` and a note that says what to redo:
+  a note is required to request changes.
+- Wake shows when the reviewing session is the same session that did the work. Say so to the
+  user when you review your own task.

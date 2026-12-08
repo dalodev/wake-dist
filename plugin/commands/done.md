@@ -19,3 +19,5 @@ Finish the task this session holds, following the `wake` skill.
    - a CLI change: the command's output.
 4. Call `mcp__wake__complete_task` with a `verification` that says what you checked and the
    `commits` that hold the work.
+5. When `mcp__wake__complete_task` answers `review` `pending`, a person reviews the task in To review:
+   tell the user so, do not wait for it, and go on with other work.
