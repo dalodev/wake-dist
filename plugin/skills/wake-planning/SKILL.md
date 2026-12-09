@@ -46,6 +46,9 @@ milestones:
   `version` and `changes`.
 - `changes` lists phase names whatever the method: OpenSpec change directories, Spec Kit
   feature directories (`001-user-auth`) or ODD document names without `.md` (`login`).
+- The order of `changes` is the order of the milestone's phases on the Roadmap and in its
+  schedule, whatever day each phase started, so list them in the order they will be worked.
+  A finished milestone keeps its order.
 - An archived OpenSpec change keeps its name: `repo-sync` still names
   `archive/2026-10-17-repo-sync`; the dated name works too.
 - A phase listed in no milestone is Unplanned. Leave it out of the file; it needs nothing else.

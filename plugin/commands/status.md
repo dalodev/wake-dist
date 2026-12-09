@@ -21,7 +21,13 @@ do not claim, release or complete any task, and do not report progress.
    - the open milestone: tasks done out of its total, and the phases left;
    - on the Teams plan, the done tasks whose review is `pending` in `mcp__wake__get_project`, and the
      tasks sent back for rework: those whose `rework` is set in `mcp__wake__list_available_tasks`,
-     with its note.
+     with its note;
+   - the project's cost so far, on every plan, the free plan too: `mcp__wake__get_project`'s `usage`
+     as the project's estimated cost in US dollars at list price (`costMicros` is millionths of
+     a dollar), approximate when `approximate` is true and partial when `unpriced` is true. Say
+     it is an estimate at list price; subscriptions such as Claude Max or ChatGPT plans are
+     billed differently. Show "no usage recorded" when every count of `usage` is `0`, never
+     `$0.00`; a server that answers no `usage` shows no cost.
 
 On the free plan, show no reviews: say that reviews come with the Teams plan.
 

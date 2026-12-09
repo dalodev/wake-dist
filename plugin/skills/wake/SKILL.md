@@ -40,6 +40,11 @@ in, tell the user to run `/mcp` and choose `wake`.
    after they confirm call `claim_task` again with `confirmTakeover: true`.
 5. Tasks listed as claimed by other sessions are off limits, even when the user's request
    touches them; say so and ask how to proceed.
+6. Read the `memory` of the `claim_task` result before you start: what earlier sessions did on
+   this task, newest first. Read the handoffs first, what they tried, decided and left open,
+   then the notes, reviews, questions and completions. Build on them, and do not repeat what
+   earlier sessions tried without a new reason. When `nextCursor` is set, read the older pages
+   with `get_task_memory`.
 
 ## While working
 
@@ -95,9 +100,24 @@ Before you call `complete_task`, attach proof that the work works and how it loo
   `verification` that says what you checked and the `commits` that hold the work.
 - If you stop working on a task without finishing it, call `release_task` so another session
   can take it. When the session ends, Wake releases the claims it still holds.
+- Every time you call `release_task` or `complete_task`, pass a `handoff` for whoever reads the
+  task next: `tried` (what you tried, including what did not work), `decided` (what you decided
+  and why) and `leftOpen` (follow-ups, known limits), at least one of them, each up to 2000
+  characters. Release with a handoff before your agent session ends: a session that ends while
+  it holds a task leaves none.
 - To plan new work, propose phases for your branch with `plan_roadmap`; the planning
   method's files stay the source of truth.
 - To plan a roadmap, its milestones or a new phase, follow the `wake-planning` skill.
+
+## What's new in Wake
+
+- The session context may end with a What's new section, from the server's release notes. When
+  the features it describes help the task, you may use the features it describes; tell the user
+  about them only when they ask.
+- When the user asks what is new in Wake, run `wake whats-new` (or
+  `wake whats-new --since <version>` for every release after the one they know) and present the
+  answer in your own words: short, grouped by novelty, with the docs links it gives.
+- Describe only what the text says: never describe a feature the text does not hold.
 
 ## Reviews and rework
 
