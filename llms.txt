@@ -2,7 +2,7 @@
 
 > Self-hosted project management for people who code with AI agents: each agent claims its task, reports as it works and closes it with proof, on a live roadmap. Free for up to 3 people.
 
-Wake keeps the plan in your repository, written with OpenSpec, Spec Kit or ODD, and the work on a server you run with Docker. Claude Code, Codex, OpenCode and Pi connect through the `wake` CLI and Wake's MCP server: an agent claims a task before it touches code, so no other agent can take it, and completes it with its tests and screenshots attached.
+Wake keeps the plan in your repository, written with OpenSpec, Spec Kit or ODD, and the work on a server you run with Docker. Claude Code, Codex, OpenCode and Pi connect through the `wake` CLI and Wake's MCP server: an agent claims a task before it touches code, so no other agent can take it, and completes it with its tests and screenshots attached. Each task remembers what its agents tried, decided and left open, handed to the next agent that claims it, and shows its sessions' tokens and estimated cost.
 
 ## Start
 

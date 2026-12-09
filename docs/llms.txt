@@ -65,3 +65,8 @@
 - [License](https://dalodev.github.io/wake-dist/docs/reference/license): The licenses that cover Wake's server and web app, the free plan, the CLI and the integrations, the documentation and older releases.
 - [Teams license terms](https://dalodev.github.io/wake-dist/docs/reference/teams-license): The Teams license terms: who can buy, what a key allows, payment, refunds, expiry, revocation, liability and your billing details.
 - [Get help](https://dalodev.github.io/wake-dist/docs/reference/help): Where to ask a question about Wake, what to include when you report a bug, how to report a vulnerability privately, and where to buy a Teams license.
+
+## What's new
+
+- [What's new](https://dalodev.github.io/wake-dist/docs/whats-new/): What changed in each Wake release, newest first: what each novelty means for you, how to use it and where to read more.
+- [3.4.0 · Memory and cost](https://dalodev.github.io/wake-dist/docs/whats-new/v3.4.0): Tasks remember what earlier sessions learned, every task shows what it cost, and each release now tells you what it brought.
