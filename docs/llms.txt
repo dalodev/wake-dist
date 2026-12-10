@@ -69,5 +69,6 @@
 ## What's new
 
 - [What's new](https://dalodev.github.io/wake-dist/docs/whats-new/): What changed in each Wake release, newest first: what each novelty means for you, how to use it and where to read more.
+- [3.4.2 · No usage left behind](https://dalodev.github.io/wake-dist/docs/whats-new/v3.4.2): Turning on exact Claude Code usage in a long session keeps its earlier usage, and /wake-notifications loads in Pi.
 - [3.4.1 · Exact Claude Code usage](https://dalodev.github.io/wake-dist/docs/whats-new/v3.4.1): With the OpenTelemetry export on, Claude Code's usage is recorded exact, with Claude Code's own cost.
 - [3.4.0 · Memory and cost](https://dalodev.github.io/wake-dist/docs/whats-new/v3.4.0): Tasks remember what earlier sessions learned, every task shows what it cost, and each release now tells you what it brought.
