@@ -1,5 +1,5 @@
 ---
-description: Guide setting up Wake notifications: your choices, Slack, Microsoft Teams and email
+description: "Guide setting up Wake notifications: your choices, Slack, Microsoft Teams and email"
 ---
 <!-- Managed by wake connect: `wake connect claude-code` updates this file, `wake disconnect claude-code` removes it. -->
 

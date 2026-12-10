@@ -1,6 +1,6 @@
 ---
-description: Plan an idea as a Wake change, without writing code
-argument-hint: <idea>
+description: "Plan an idea as a Wake change, without writing code"
+argument-hint: "<idea>"
 ---
 <!-- Managed by wake connect: `wake connect claude-code` updates this file, `wake disconnect claude-code` removes it. -->
 

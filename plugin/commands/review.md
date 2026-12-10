@@ -1,6 +1,6 @@
 ---
-description: Review done tasks waiting for a person (Teams plan)
-argument-hint: [task]
+description: "Review done tasks waiting for a person (Teams plan)"
+argument-hint: "[task]"
 ---
 <!-- Managed by wake connect: `wake connect claude-code` updates this file, `wake disconnect claude-code` removes it. -->
 

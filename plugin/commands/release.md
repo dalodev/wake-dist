@@ -1,5 +1,5 @@
 ---
-description: Release the open milestone with this repository's own process
+description: "Release the open milestone with this repository's own process"
 ---
 <!-- Managed by wake connect: `wake connect claude-code` updates this file, `wake disconnect claude-code` removes it. -->
 

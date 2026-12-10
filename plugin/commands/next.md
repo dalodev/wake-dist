@@ -1,5 +1,5 @@
 ---
-description: Propose the next Wake task and claim it once you confirm
+description: "Propose the next Wake task and claim it once you confirm"
 ---
 <!-- Managed by wake connect: `wake connect claude-code` updates this file, `wake disconnect claude-code` removes it. -->
 

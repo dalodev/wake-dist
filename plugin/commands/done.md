@@ -1,5 +1,5 @@
 ---
-description: Verify, attach evidence and complete the Wake task this session holds
+description: "Verify, attach evidence and complete the Wake task this session holds"
 ---
 <!-- Managed by wake connect: `wake connect claude-code` updates this file, `wake disconnect claude-code` removes it. -->
 

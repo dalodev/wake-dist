@@ -1,5 +1,5 @@
 ---
-description: Show the Wake tasks held, free and left in the open milestone
+description: "Show the Wake tasks held, free and left in the open milestone"
 ---
 <!-- Managed by wake connect: `wake connect claude-code` updates this file, `wake disconnect claude-code` removes it. -->
 
