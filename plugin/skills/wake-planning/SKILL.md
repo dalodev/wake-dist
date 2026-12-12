@@ -119,3 +119,13 @@ under `odd/tasks/`), a milestone id or phase listed twice, an invalid `version`
 (`v<major>.<minor>.<patch>`, optional `-prerelease`), an unknown key, a missing or too long
 field, or a goal with a line break. Nothing is sent until the file is valid: fix the named
 line and run `wake sync` again.
+
+## When `wake sync` refuses the whole plan
+
+Each `wake sync` sends the whole plan the branch owns, archived changes included, so a sync can
+be refused because the whole plan is over the server's limit. Nothing is synced and Wake keeps
+the last plan. The line `wake sync` prints names the limit and what to do: the plan's size and the
+server's, an older server to upgrade, or a proxy in front of it to configure.
+
+Tell the user, quoting that line, and let them decide. Never delete, archive or shorten plan files
+to fit: the plan in the repository is theirs, and what Wake shows follows it.
