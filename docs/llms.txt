@@ -31,7 +31,7 @@
 - [Workspaces and roles](https://dalodev.github.io/wake-dist/docs/use/workspaces): Workspaces hold projects and the people who work on them: switch between them, invite people, what owners, members and viewers can do, and remove a member.
 - [Audit log](https://dalodev.github.io/wake-dist/docs/use/audit-log): Wake's audit log of who changed a workspace's people and tokens: how owners read it, download it as CSV, and what it records.
 - [Notifications](https://dalodev.github.io/wake-dist/docs/use/notifications): Wake's notifications when work waits on a person, and how an owner sends them to a Slack or Microsoft Teams channel with an incoming webhook.
-- [Installation](https://dalodev.github.io/wake-dist/docs/use/installation): Wake's Installation screen: who administers a server, its accounts, administrators and license key, its id, and the activity of every change.
+- [Installation](https://dalodev.github.io/wake-dist/docs/use/installation): Wake's Installation screen: who administers a server, its accounts, administrators, license key and sync limit, its id, and the activity of every change.
 - [Tokens](https://dalodev.github.io/wake-dist/docs/use/tokens): Create and revoke personal access tokens that let the wake CLI, a script or a CI pipeline act as you in one workspace.
 - [Your account](https://dalodev.github.io/wake-dist/docs/use/account): Your Wake account: choose your notifications, sign in with GitHub, Google, Microsoft or your company's provider, change your password and sign out everywhere.
 
@@ -69,6 +69,7 @@
 ## What's new
 
 - [What's new](https://dalodev.github.io/wake-dist/docs/whats-new/): What changed in each Wake release, newest first: what each novelty means for you, how to use it and where to read more.
+- [3.4.4 · Room for bigger plans](https://dalodev.github.io/wake-dist/docs/whats-new/v3.4.4): Plans of up to 5,000 tasks sync, a refused plan says what to do, and an administrator can raise the limit to 10,000 tasks from the web app.
 - [3.4.2 · No usage left behind](https://dalodev.github.io/wake-dist/docs/whats-new/v3.4.2): Turning on exact Claude Code usage in a long session keeps its earlier usage, and /wake-notifications loads in Pi.
 - [3.4.1 · Exact Claude Code usage](https://dalodev.github.io/wake-dist/docs/whats-new/v3.4.1): With the OpenTelemetry export on, Claude Code's usage is recorded exact, with Claude Code's own cost.
 - [3.4.0 · Memory and cost](https://dalodev.github.io/wake-dist/docs/whats-new/v3.4.0): Tasks remember what earlier sessions learned, every task shows what it cost, and each release now tells you what it brought.
